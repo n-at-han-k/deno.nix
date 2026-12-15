@@ -4,7 +4,8 @@ A tiny Deno server that serves a page, keeps its state in sync over a websocket,
 and loads the page script and data from files you pass in.
 
 ```sh
-nix run . -- table.js example-data.json
+nix run . -- table.js example-data.json          # table.html
+nix run .#blank -- table.js example-data.json    # blank.html
 ```
 
 - **first argument** – a JavaScript file loaded into the page (`/page.js`). It
@@ -15,8 +16,8 @@ nix run . -- table.js example-data.json
 
 Open http://localhost:8000.
 
-`table.js` wires the data up to `<regular-table>` and the open/save buttons in
-`index.html`, but any script works.
+`table.html` renders the data with `<regular-table>`, `blank.html` only has the
+open/save buttons. `table.js` wires the data up to both, but any script works.
 
 ## Import / export
 

@@ -4,6 +4,7 @@ if (!script || !data) {
   Deno.exit(64);
 }
 
+const page = Deno.env.get("PAGE") ?? "table.html";
 const initial = await Deno.readTextFile(data);
 const pages = new Set<WebSocket>();
 const replies = new Map<string, (rows: unknown) => void>();
@@ -52,5 +53,7 @@ Deno.serve({ port: 8000 }, async (req) => {
       headers: { "content-type": "text/javascript" },
     });
   }
-  return file("./index.html", "text/html; charset=utf-8");
+  if (pathname === "/table.html") return file("./table.html", "text/html; charset=utf-8");
+  if (pathname === "/blank.html") return file("./blank.html", "text/html; charset=utf-8");
+  return file(`./${page}`, "text/html; charset=utf-8");
 });
