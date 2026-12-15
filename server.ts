@@ -49,7 +49,9 @@ Deno.serve({ port: 8000 }, async (req) => {
 
   if (pathname === "/index.js") return file("./index.js", "text/javascript");
   if (pathname === "/page.js") {
-    return new Response(await Deno.readFile(script), {
+    const source = await Deno.readTextFile(script);
+    // Drop a hashbang, it is only there so the file can be run directly.
+    return new Response(source.replace(/^#![^\n]*\n?/, ""), {
       headers: { "content-type": "text/javascript" },
     });
   }

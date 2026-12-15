@@ -1,3 +1,5 @@
+#!/usr/bin/env -S nix run github:n-at-han-k/deno.nix#table --
+
 // Example page script: renders the shared state with <regular-table>.
 const { state, load, exported, subscribe } = window.table;
 
