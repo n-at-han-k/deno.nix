@@ -1,0 +1,13 @@
+[
+  ["city", "country", "population"],
+  ["Tokyo", "Japan", 13960000],
+  ["Delhi", "India", 16787941],
+  ["Shanghai", "China", 24870895],
+  ["São Paulo", "Brazil", 12325232],
+  ["Mexico City", "Mexico", 9209944],
+  ["Cairo", "Egypt", 9540000],
+  ["Mumbai", "India", 12442373],
+  ["Beijing", "China", 21893095],
+  ["Dhaka", "Bangladesh", 8906000],
+  ["Osaka", "Japan", 2691185]
+]

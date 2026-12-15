@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Regular Table</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/regular-table@0.10/dist/css/material.css" />
+    <script type="module" src="https://cdn.jsdelivr.net/npm/regular-table@0.10/dist/esm/regular-table.js"></script>
+    <script type="module" src="/index.js"></script>
+    <script type="module" src="/page.js"></script>
+    <style>
+      body { margin: 0; height: 100vh; display: flex; flex-direction: column; }
+      body > div { padding: 8px; }
+      regular-table { flex: 1; position: relative; }
+    </style>
+  </head>
+  <body>
+    <div>
+      <button id="open" type="button">open file</button>
+      <input id="file" type="file" accept=".json" hidden />
+      <button id="save" type="button">save to disk</button>
+    </div>
+    <regular-table></regular-table>
+  </body>
+</html>
